@@ -472,13 +472,13 @@ p { margin: 0 0 16px; }
 .person-card > img {
   width: 100%;
   aspect-ratio: 3 / 4;
-  object-fit: contain;
-  object-position: center;
+  object-fit: cover;
+  object-position: center 30%;
   background: var(--surface-soft);
   border-radius: 8px;
 }
 .person-card > img[src$=".svg"] {
-  object-fit: contain;
+  object-fit: cover;
   padding: 0;
 }
 .person-body {
@@ -505,7 +505,6 @@ p { margin: 0 0 16px; }
   color: var(--navy-2);
 }
 .person-links a:hover { color: var(--accent); }
-.alumni-graduates { margin-bottom: 16px; }
 
 /* People sections */
 .current-members-section { padding-bottom: 48px; }
@@ -513,21 +512,47 @@ p { margin: 0 0 16px; }
 .alumni-section { padding-top: 6px; }
 .alumni-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
 }
 .alumni-card {
+  min-width: 0;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 16px;
-  box-shadow: 0 10px 28px rgba(42, 34, 48, 0.055);
+  border-radius: var(--radius-sm);
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.alumni-card > img {
+  width: 72px;
+  flex: 0 0 72px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 30%;
+  background: var(--surface-soft);
+  border-radius: 6px;
+}
+.alumni-card:not(.alumni-with-photo) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0;
 }
 .alumni-card h3 {
   color: var(--navy);
-  margin-bottom: 6px;
+  margin: 0 0 4px;
+  font-size: 1.04rem;
+  line-height: 1.35;
 }
-.alumni-card p:last-child { margin-bottom: 0; }
+.alumni-card .role { margin-bottom: 4px; font-size: 0.79rem; line-height: 1.4; }
+.alumni-card p { font-size: 0.85rem; line-height: 1.5; margin: 0; }
+.alumni-body { min-width: 0; }
+@media (max-width: 760px) {
+  .alumni-list { grid-template-columns: 1fr; }
+}
 
 .publication-note {
   color: var(--muted);
