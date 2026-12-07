@@ -765,3 +765,16 @@ p { margin: 0 0 16px; }
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Contact form */
+.contact-message { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+.contact-message h2 { font-size: 1.25rem; margin: 0 0 12px; }
+.contact-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.contact-message label { display: block; font-size: .9rem; font-weight: 700; margin: 12px 0 4px; }
+.contact-message input, .contact-message textarea { box-sizing: border-box; display: block; width: 100%; font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 5px; padding: 9px 10px; }
+.contact-message input:focus, .contact-message textarea:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+.contact-message textarea { resize: vertical; min-height: 110px; }
+.contact-message button { margin-top: 14px; cursor: pointer; }
+.contact-help { font-size: .82rem; margin: 8px 0 0; }
+.contact-help:empty { display: none; }
+@media (max-width: 540px) { .contact-fields { grid-template-columns: 1fr; gap: 0; } }
