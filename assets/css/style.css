@@ -721,3 +721,142 @@ body:has(.home-scholarship) .site-footer { margin-top: 0; }
 .contact-help { font-size: .82rem; margin: 8px 0 0; }
 .contact-help:empty { display: none; }
 @media (max-width: 540px) { .contact-fields { grid-template-columns: 1fr; gap: 0; } }
+
+/* Editorial redesign preview — 2026-12-07.
+   Original content, artwork, and behavior retained. */
+:root {
+  --bg:#faf6f0; --surface:#fffdf9; --surface-soft:#ede5dc;
+  --ink:#29232d; --muted:#605761; --line:#d9cfc5;
+  --navy:#35283e; --navy-deep:#2b2133; --navy-2:#355e5a;
+  --accent:#884819; --accent-decor:#c87c3f; --accent-2:#d9ac80;
+  --sage:#e7eee8; --sage-surface:#f3f7f2; --sage-line:#c4d2c7;
+  --teal-deep:#294c49; --field-surface:#fffdf9;
+  --radius:4px; --radius-sm:4px; --max:1220px;
+  --serif:Georgia, 'Times New Roman', serif;
+  --gutter:clamp(22px,4.5vw,64px);
+}
+body {font-family:Arial,Helvetica,sans-serif; font-size:1rem; line-height:1.65; }
+main {min-height:65vh;}
+.container,.header-inner,.hero-inner,.footer-inner {padding-inline:var(--gutter);}
+.section {padding-block:clamp(38px,5vw,76px);}
+h1,h2 {font-family:var(--serif);font-weight:400;letter-spacing:-.035em;}
+h1 {font-size:clamp(2.65rem,6vw,5rem);line-height:1.03;}
+h2 {font-size:clamp(1.8rem,3vw,2.65rem);}
+h3 {line-height:1.35;}
+.section-header {margin-bottom:30px;}
+.site-header {background:var(--bg);border-bottom:1px solid var(--line);}
+.header-inner {min-height:90px; padding-block:14px;}
+.brand {display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:12px; color:var(--navy);min-width:0;}
+.brand::before {content:"";grid-row:1 / 3;width:56px;height:56px;align-self:center;background:url("../branding/tang-lab-logo.png") center/160% no-repeat;border-radius:3px;}
+.brand strong {font-family:var(--serif);text-transform:none;font-weight:400;letter-spacing:-.045em;font-size:1.75rem;line-height:1.15;}
+.brand span {color:var(--muted);font-size:.74rem;margin:0;line-height:1.4;}
+.brand:hover {color:var(--accent);}
+.site-nav {gap:clamp(3px,1vw,14px);}
+.site-nav a {color:var(--navy);font-size:.89rem;font-weight:600;border-radius:0;padding:12px 8px;border-bottom:2px solid transparent;}
+.site-nav a:hover {background:transparent;color:var(--accent);border-color:var(--accent-2);}
+.site-nav a[aria-current="page"] {color:var(--accent);background:transparent;box-shadow:none;border-color:var(--accent-decor);}
+.site-header :focus-visible {outline-color:var(--navy-2);}
+.nav-toggle {color:var(--navy);background:var(--surface);border-color:var(--line);min-height:44px;}
+.button {min-height:46px;padding:11px 19px;border-radius:3px;}
+.button.primary,.hero .button.primary {background:var(--navy);color:white;}
+.button.primary:hover,.hero .button.primary:hover {background:var(--navy-2);color:white;}
+.button.secondary,.hero .button.secondary {background:transparent;color:var(--navy);border-color:#a89ba9;}
+.button.secondary:hover,.hero .button.secondary:hover {background:var(--surface-soft);color:var(--navy);border-color:var(--navy);}
+.hero {background:var(--bg);border-bottom:0;overflow:visible;}
+.hero-inner {padding-block:clamp(32px,5vw,72px) 0;grid-template-columns:1.05fr .95fr;column-gap:clamp(30px,5vw,70px);row-gap:0;align-items:center;}
+.hero-copy {grid-column:1;grid-row:1;color:var(--navy);text-shadow:none;max-width:620px;padding-block:18px 30px;}
+.hero-copy::before {content:"MOLECULAR VIROLOGY  /  HOWARD UNIVERSITY";display:block;color:var(--accent);font-size:.7rem;letter-spacing:.13em;font-weight:700;line-height:1.5;margin-bottom:22px;}
+.hero-copy .lede {color:var(--muted);font-size:clamp(1.06rem,1.65vw,1.24rem);max-width:48ch;}
+.hero-inner::before {content:"";grid-column:2;grid-row:1;align-self:stretch;min-height:330px;background:#35283e url("../images/research/home-hero.png") center/cover no-repeat;border-bottom:5px solid var(--accent-decor);}
+.hero-actions {margin-top:30px;}
+.hero-focus {grid-column:1/-1;grid-row:2;margin-top:clamp(36px,5vw,70px);padding:26px 0 36px;border:0;border-top:1px solid var(--line);color:var(--navy);text-shadow:none;}
+.hero-focus h2 {font-family:Arial,Helvetica,sans-serif;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 15px;}
+.hero-list {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:0;}
+.hero-list li {border-top:0;border-left:2px solid var(--accent-decor);padding:0 0 0 14px;align-content:start;}
+.hero-list li strong {color:var(--navy);font-size:1rem;}
+.hero-list li span {color:var(--muted);font-size:.88rem;line-height:1.5;}
+.hero :focus-visible,.page-hero :focus-visible {outline-color:var(--navy-2);}
+.home-scholarship {background:var(--teal-deep);color:white;}
+.home-scholarship h2,.home-scholarship h3 {color:white;}
+.home-publications {gap:0 40px;}
+.scholarship-item {padding:20px 0 25px;border-top:1px solid #77908a;}
+.scholarship-item h3 {font-family:var(--serif);font-size:clamp(1.2rem,1.8vw,1.55rem);font-weight:400;line-height:1.4;margin-bottom:0;}
+.scholarship-item .program-label {color:var(--on-dark-accent);font-size:.76rem;letter-spacing:.025em;margin-bottom:10px;}
+.home-scholarship .section-link {margin-top:14px;}
+.page-hero {background:var(--sage);color:var(--navy);border-bottom:1px solid var(--sage-line);}
+.page-hero .container {padding-block:clamp(35px,5vw,70px) clamp(30px,4vw,54px);}
+.page-hero h1 {font-size:clamp(2.5rem,5vw,4.35rem);margin-bottom:0;}
+.page-hero .lede {margin-top:17px;color:var(--muted);max-width:72ch;font-size:1.08rem;}
+.research-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 54px;counter-reset:research;}
+.research-card {counter-increment:research;border-top:1px solid var(--line);padding:24px 0 16px;}
+.research-card::before {content:"0" counter(research);display:block;color:var(--accent);font-size:.78rem;font-weight:700;letter-spacing:.08em;margin-bottom:13px;}
+.research-card h2 {font-size:clamp(1.65rem,2.5vw,2.1rem);}
+.research-card p {max-width:52ch;}
+.people-grid {gap:0 36px;}
+.person-card {border:0;border-top:1px solid var(--line);border-radius:0;background:transparent;padding:24px 0;gap:22px;grid-template-columns:clamp(95px,12vw,148px) minmax(0,1fr);}
+.person-card > img {border-radius:3px;}
+.person-body h3 {font-family:var(--serif);font-size:1.38rem;font-weight:400;}
+.person-body p {font-size:.92rem;line-height:1.6;}
+.person-body .role {font-size:.78rem;margin-bottom:8px;}
+.person-links {padding-top:12px;}
+.person-links a {font-size:.82rem;text-decoration:underline;text-underline-offset:3px;}
+.alumni-list {grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:auto;gap:0 28px;}
+.alumni-card {border:0;border-top:1px solid var(--sage-line);background:transparent;border-radius:0;height:auto;min-height:124px;padding:18px 0;}
+.alumni-card h3 {font-family:var(--serif);font-weight:400;font-size:1.15rem;}
+.alumni-card > img {border-radius:3px;}
+.group-photo-gallery {gap:16px;}
+.group-photo-thumb {border-radius:3px;aspect-ratio:4/3;}
+.publication-list {max-width:920px;}
+.publication-card {padding:24px 0;}
+.publication-card h3 {font-family:var(--serif);font-size:clamp(1.2rem,2vw,1.5rem);font-weight:400;line-height:1.4;}
+.citation {font-size:.93rem;max-width:88ch;}
+.publication-links a,.database-links a {text-decoration:underline;text-underline-offset:4px;}
+.database-heading {font-size:1.4rem;}
+.filter-bar {gap:8px;margin-bottom:30px;}
+.filter-button {background:transparent;border-radius:3px;min-height:44px;}
+.filter-button.active {background:var(--teal-deep);}
+.card {background:var(--surface);border:1px solid var(--line);padding:clamp(19px,3vw,32px);border-radius:3px;}
+.contact-layout {gap:clamp(24px,4vw,52px);}
+.contact-message h2 {font-family:var(--serif);font-size:1.8rem;}
+.contact-message input,.contact-message textarea {border-radius:3px;}
+.location-photo-card {border-radius:3px;}
+.site-footer {margin-top:0;border-top:3px solid var(--accent-decor);}
+.footer-inner {padding-block:34px;gap:24px;}
+.footer-brand strong {font-family:var(--serif);font-size:1.45rem;font-weight:400;}
+.footer-logo-frame {border-radius:3px;}
+.footer-links {font-size:.87rem;}
+@media(max-width:1000px) {
+  .alumni-list {grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:900px) {
+  .hero-inner {grid-template-columns:1.05fr .95fr;}
+  .hero-inner::before {min-height:285px;}
+  .hero-list {grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;}
+  .people-grid {grid-template-columns:1fr;}
+  .home-publications,.research-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:760px) {
+  .header-inner {align-items:center;min-height:76px;}
+  .brand {grid-template-columns:44px minmax(0,1fr);column-gap:8px;}
+  .brand::before {width:44px;height:44px;}
+  .brand strong {font-size:1.42rem;}
+  .brand span {font-size:.68rem;}
+  .site-nav {top:calc(100% + 6px);background:var(--surface);border-color:var(--line);border-radius:3px;}
+  .site-nav a {padding:12px 14px;border-radius:0;}
+  .hero-inner {grid-template-columns:minmax(0,1fr);padding-top:24px;}
+  .hero-copy {grid-column:1;grid-row:1;padding:8px 0 25px;}
+  .hero-inner::before {grid-column:1;grid-row:2;min-height:0;aspect-ratio:16/9;}
+  .hero-focus {grid-row:3;margin-top:30px;padding-top:20px;}
+  .home-publications,.research-grid {grid-template-columns:1fr;}
+  .research-grid {gap:12px;}
+  .person-card {grid-template-columns:100px minmax(0,1fr);gap:16px;}
+  .footer-links {justify-content:flex-start;}
+}
+@media(max-width:400px) {
+  .brand span {max-width:175px;}
+  .header-inner {gap:8px;padding-inline:14px;}
+  .hero-list,.alumni-list {grid-template-columns:1fr;}
+  .group-photo-gallery {gap:8px;}
+  .person-card {grid-template-columns:84px minmax(0,1fr);}
+  .person-body h3 {font-size:1.18rem;}
+}
