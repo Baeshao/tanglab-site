@@ -1,0 +1,55 @@
+/* Home page only — retain the original IFA artwork and editorial layout. */
+body {
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --surface-soft: #e8edf2;
+  --ink: #202c39;
+  --muted: #526171;
+  --line: #d4dce4;
+  --navy: #20364d;
+  --navy-deep: #17283b;
+  --navy-2: #245d79;
+  --accent: #245d79;
+  --accent-decor: #567e98;
+  --accent-2: #9fb7c8;
+  --on-dark-muted: #d9e2eb;
+  --on-dark-accent: #d9edf8;
+}
+.site-header { background: #ffffff; }
+.hero {
+  background:
+    linear-gradient(90deg, rgba(6,15,26,.54) 0%, rgba(6,15,26,.45) 29%, rgba(6,15,26,.24) 52%, rgba(6,15,26,.43) 76%, rgba(6,15,26,.51) 100%),
+    url("../images/research/home-hero.png") center / cover no-repeat;
+  background-color: #101a25;
+  border-bottom: 0;
+}
+.hero-copy, .hero-focus {
+  text-shadow: 0 1px 3px rgba(0,0,0,.95), 0 2px 12px rgba(0,0,0,.65);
+}
+.hero-copy .lede, .hero-list li span { color: #ffffff; }
+.hero-copy::before, .hero-focus h2 { color: #e2f2ff; }
+.hero .button { text-shadow: none; }
+.hero .button.primary { background: #ffffff; color: #20364d; border-color: #ffffff; }
+.hero .button.primary:hover { background: #dbe8f0; color: #17283b; border-color: #dbe8f0; }
+.hero .button.secondary { background: rgba(10,20,32,.62); color: #ffffff; border-color: #d4e1ed; }
+.hero .button.secondary:hover { background: #20364d; color: #ffffff; border-color: #ffffff; }
+.hero-focus { border-color: rgba(255,255,255,.5); }
+.hero-list li { border-color: rgba(255,255,255,.34); }
+.home-scholarship { background: #f7f8fa; color: var(--ink); }
+.home-scholarship h2, .home-scholarship h3 { color: var(--navy); }
+.home-scholarship .scholarship-item { border-top-color: #b6c6d2; }
+.home-scholarship .program-label { color: #245d79; }
+.home-scholarship .scholarship-item h3 a:hover { color: #245d79; }
+.home-scholarship .button.secondary { background: #ffffff; color: var(--navy); border-color: #74899a; }
+.home-scholarship .button.secondary:hover { background: #e8edf2; border-color: #245d79; color: #20364d; }
+.home-scholarship :focus-visible { outline-color: #245d79; }
+.site-footer { background: var(--navy-deep); border-top: 1px solid #314b61; }
+.footer-logo-frame { background-color: #ffffff; }
+@media (max-width: 760px) {
+  .hero {
+    background:
+      linear-gradient(180deg, rgba(6,15,26,.54) 0%, rgba(6,15,26,.43) 45%, rgba(6,15,26,.54) 100%),
+      url("../images/research/home-hero.png") center / cover no-repeat;
+    background-color: #101a25;
+  }
+}
