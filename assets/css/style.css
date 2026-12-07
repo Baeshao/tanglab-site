@@ -511,11 +511,11 @@ p { margin: 0 0 16px; }
 .alumni-section { padding-top: 6px; }
 .alumni-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 290px));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: 100%;
   grid-auto-rows: 144px;
   align-items: stretch;
-  gap: 12px;
-  justify-content: start;
+  gap: 16px;
 }
 .alumni-card {
   box-sizing: border-box;
@@ -553,13 +553,14 @@ p { margin: 0 0 16px; }
 }
 .alumni-card .role { margin-bottom: 4px; font-size: 0.79rem; line-height: 1.4; }
 .alumni-card p { font-size: 0.85rem; line-height: 1.5; margin: 0; }
-.alumni-body { min-width: 0; }
-@media (max-width: 760px) {
-  .alumni-list { grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 290px)); }
+.alumni-body { min-width: 0; overflow-wrap: anywhere; }
+.alumni-with-photo h3 { font-size: .96rem; line-height: 1.25; }
+.alumni-with-photo p { font-size: .8rem; line-height: 1.35; }
+@media (max-width: 1000px) {
+  .alumni-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media (max-width: 340px) {
-  .alumni-list { grid-auto-rows: 176px; }
-  .alumni-card { height: 176px; }
+@media (max-width: 540px) {
+  .alumni-list { grid-template-columns: minmax(0, 1fr); }
 }
 
 .publication-note {
