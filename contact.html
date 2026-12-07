@@ -6,8 +6,8 @@
   <title>Contact | Tang Lab</title>
   <meta name="description" content="Contact Tang Lab at Howard University College of Medicine in Washington, DC.">
   <link rel="icon" href="assets/branding/favicon.svg?v=20260929" type="image/svg+xml" sizes="any">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script defer src="assets/js/script.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=20261207c">
+  <script defer src="assets/js/script.js?v=20261207c"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -52,6 +52,21 @@
             <strong>Address</strong>
             <span>520 W Street NW, Washington, DC 20059</span>
           </div>
+          <form id="contact-form" class="contact-message" data-recipient="qiyi.tang@howard.edu">
+            <h2>Contact Dr. Tang</h2>
+            <div class="contact-fields">
+              <div><label for="contact-name">Name</label><input id="contact-name" name="name" autocomplete="name" required maxlength="120"></div>
+              <div><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="254"></div>
+            </div>
+            <label for="contact-subject">Subject</label>
+            <input id="contact-subject" name="subject" required maxlength="180">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" required maxlength="3000"></textarea>
+            <button type="submit" class="button primary">Open email draft</button>
+            <p class="contact-help">Opens your email application with your message ready to send.</p>
+            <p id="contact-status" class="contact-help" role="status"></p>
+            <noscript><p>Please enable JavaScript to prepare your email.</p></noscript>
+          </form>
         </div>
 
         <figure class="location-photo-card">
