@@ -1,52 +1,18 @@
-/* Home page only — retain the original IFA artwork and editorial layout. */
-body {
-  --bg: #f6f3ee;
-  --surface: #ffffff;
-  --surface-soft: #f0ece6;
-  --ink: #232730;
-  --muted: #646b72;
-  --line: #ddd8d1;
-  --navy: #32283a;
-  --navy-deep: #2a2230;
-  --navy-2: #426663;
-  --accent: #9a5d2f;
-  --accent-decor: #b8753c;
-  --accent-2: #d5a36d;
-  --on-dark-muted: #d3ccd5;
-  --on-dark-accent: #e6c39f;
-}
-.site-header { background: var(--surface); }
-.brand, .site-nav a { color: var(--ink); }
-.site-nav a[aria-current="page"], .site-nav a:hover { color: var(--accent); }
+/* Home only: preserve clearer microscopy image without overriding the shared palette. */
 .hero {
   background:
     linear-gradient(90deg, rgba(24,25,29,.54) 0%, rgba(24,25,29,.45) 29%, rgba(24,25,29,.24) 52%, rgba(24,25,29,.43) 76%, rgba(24,25,29,.51) 100%),
     url("../images/research/home-hero.png") center / cover no-repeat;
   background-color: #18191d;
-  border-bottom: 0;
+  border-bottom: 2px solid var(--accent-decor);
 }
 .hero-copy, .hero-focus {
   text-shadow: 0 1px 3px rgba(0,0,0,.95), 0 2px 12px rgba(0,0,0,.65);
 }
-.hero-copy .lede, .hero-list li span { color: #ffffff; }
-.hero-copy::before, .hero-focus h2 { color: #f0cda8; }
+.hero-copy .lede, .hero-list li span { color: #fff; }
 .hero .button { text-shadow: none; }
-.hero .button.primary { background: #ffffff; color: #32283a; border-color: #ffffff; }
-.hero .button.primary:hover { background: #f2ece6; color: #2a2230; border-color: #f2ece6; }
-.hero .button.secondary { background: rgba(255,255,255,.08); color: #ffffff; border-color: rgba(255,255,255,.45); }
-.hero .button.secondary:hover { background: rgba(255,255,255,.16); color: #ffffff; border-color: rgba(255,255,255,.7); }
 .hero-focus { border-color: rgba(255,255,255,.5); }
 .hero-list li { border-color: rgba(255,255,255,.34); }
-.home-scholarship { background: #f6f3ee; color: var(--ink); }
-.home-scholarship h2, .home-scholarship h3 { color: var(--navy); }
-.home-scholarship .scholarship-item { border-top-color: #ddd8d1; }
-.home-scholarship .program-label { color: var(--accent); }
-.home-scholarship .scholarship-item h3 a:hover { color: var(--accent); }
-.home-scholarship .button.secondary { background: #ffffff; color: var(--navy); border-color: #ddd8d1; }
-.home-scholarship .button.secondary:hover { background: #f0ece6; border-color: #426663; color: #32283a; }
-.home-scholarship :focus-visible { outline-color: #426663; }
-.site-footer { background: var(--navy-deep); border-top: 1px solid #b8753c; }
-.footer-logo-frame { background-color: var(--bg); }
 @media (max-width: 760px) {
   .hero {
     background:
