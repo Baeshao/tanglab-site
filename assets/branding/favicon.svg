@@ -1,3 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="609 393 224 233" role="img" aria-label="Tang Lab T mark">
-  <path d="M631 404 L801 459 L821 506 L795 489 L730 471 L727 561 L779 615 L688 569 L691 460 L645 446 L620 453 Z" fill="#f29a43" stroke="#713d23" stroke-width="4" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="615 399 212 222" role="img" aria-label="Tang Lab T mark">
+  <defs>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2=".25">
+      <stop offset="0" stop-color="#bf753d"/>
+      <stop offset=".62" stop-color="#df8947"/>
+      <stop offset="1" stop-color="#ef9950"/>
+    </linearGradient>
+  </defs>
+  <path d="M631 404 L801 459 L821 506 L795 489 L730 471 L727 561 L779 615 L688 569 L691 460 L645 446 L620 453 Z" fill="url(#orange)"/>
 </svg>
