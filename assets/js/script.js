@@ -115,3 +115,19 @@
     });
   });
 })();
+
+(function () {
+  const form = document.getElementById('contact-form');
+  if (!form) return;
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const fields = new FormData(form);
+    const clean = (key) => String(fields.get(key) || '').trim();
+    const subject = clean('subject').replace(/[\r\n]+/g, ' ');
+    const body = ['Name: ' + clean('name'), 'Email: ' + clean('email'), '', clean('message')].join('\r\n');
+    const target = 'mailto:' + form.dataset.recipient + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    document.getElementById('contact-status').textContent = 'Review and send the draft in your email application. No message has been sent yet.';
+    window.location.href = target;
+  });
+})();
