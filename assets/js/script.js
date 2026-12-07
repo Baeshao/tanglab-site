@@ -92,7 +92,7 @@
       if (event.target === lightbox) lightbox.close();
     });
     lightbox.addEventListener('close', () => {
-      if (lightboxImage) lightboxImage.src = '';
+      if (lightboxImage) lightboxImage.removeAttribute('src');
     });
   }
 
@@ -119,6 +119,8 @@
 (function () {
   const form = document.getElementById('contact-form');
   if (!form) return;
+  const submit = form.querySelector('button[type="submit"]');
+  if (submit) submit.disabled = false;
   form.addEventListener('submit', function (event) {
     event.preventDefault();
     if (!form.reportValidity()) return;
