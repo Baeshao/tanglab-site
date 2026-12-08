@@ -2,29 +2,29 @@
    No external frameworks or remote fonts. */
 
 :root {
-  --bg: #e4d8cc;
-  --surface: #eee3d7;
-  --surface-soft: #d7c8bc;
-  --ink: #29262e;
-  --muted: #524b53;
-  --line: #c4b3a5;
-  --navy: #35283e;
-  --navy-2: #355e5a;
-  --accent: #824518;
-  --accent-decor: #c08048;
-  --accent-2: #d8aa7c;
-  --success: #355e5a;
-  --navy-deep: #2b2133;
-  --sage: #cbd7cf;
-  --sage-surface: #dce5dc;
-  --sage-line: #9eafa2;
-  --teal-deep: #294c49;
-  --field-surface: #f2ebe3;
-  --accent-soft: #e7c3a1;
-  --on-dark-muted: #e1d6e0;
-  --on-dark-accent: #efc59c;
-  --control-line: #88796d;
-  --shadow: 0 8px 24px rgba(43, 33, 51, 0.10);
+  --bg: #f6f5f2;
+  --surface: #ffffff;
+  --surface-soft: #eeece8;
+  --ink: #26313a;
+  --muted: #535e67;
+  --line: #d3d8d9;
+  --navy: #243442;
+  --navy-2: #385c70;
+  --accent: #92451f;
+  --accent-decor: #bc713e;
+  --accent-2: #d6a47c;
+  --success: #385c70;
+  --navy-deep: #1c2833;
+  --sage: #e5ebee;
+  --sage-surface: #f0f3f5;
+  --sage-line: #c6d1d8;
+  --teal-deep: #385c70;
+  --field-surface: #ffffff;
+  --accent-soft: #f0c6a0;
+  --on-dark-muted: #dce4e9;
+  --on-dark-accent: #f1c69e;
+  --control-line: #77858e;
+  --shadow: 0 8px 24px rgba(28,40,51, 0.10);
   --radius: 8px;
   --radius-sm: 6px;
   --max: 1180px;
@@ -121,14 +121,14 @@ button:focus-visible {
   color: white;
 }
 .site-nav a[aria-current="page"] {
-  background: #514054;
+  background: #344858;
   color: var(--on-dark-accent);
   box-shadow: inset 0 -2px 0 var(--accent-decor);
 }
 .site-header :focus-visible { outline-color: var(--on-dark-accent); }
 .nav-toggle {
   display: none;
-  border: 1px solid #988498;
+  border: 1px solid #82939f;
   background: var(--navy);
   color: white;
   padding: 8px 11px;
@@ -180,7 +180,7 @@ p { margin: 0 0 16px; }
   position: relative;
   overflow: hidden;
   background:
-    linear-gradient(90deg, rgba(43, 33, 51, 0.88) 0%, rgba(43, 33, 51, 0.78) 54%, rgba(43, 33, 51, 0.70) 100%),
+    linear-gradient(90deg, rgba(28,40,51, 0.88) 0%, rgba(28,40,51, 0.78) 54%, rgba(28,40,51, 0.70) 100%),
     url("../images/research/home-hero.png") center / cover no-repeat;
   border-bottom: 2px solid var(--accent-decor);
 }
@@ -200,8 +200,8 @@ p { margin: 0 0 16px; }
   max-width: 720px;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
 }
-.hero-copy .eyebrow { color: #f0cda8; }
-.hero-copy .eyebrow::before { background: #d5a36d; }
+.hero-copy .eyebrow { color: #f1c69e; }
+.hero-copy .eyebrow::before { background: #d6a47c; }
 .hero-copy .lede { color: rgba(255, 255, 255, 0.88); }
 
 .hero-focus {
@@ -224,7 +224,7 @@ p { margin: 0 0 16px; }
   font-size: 0.9rem;
 }
 .hero-list li strong { color: white; font-size: 0.94rem; }
-.hero-list li span { color: #f0e8ef; }
+.hero-list li span { color: #e5edf1; }
 .hero-actions,
 .actions {
   display: flex;
@@ -291,8 +291,8 @@ p { margin: 0 0 16px; }
 .home-scholarship h2, .home-scholarship h3 { color: white; }
 .home-scholarship .program-label { color: var(--on-dark-accent); }
 .home-scholarship .scholarship-item h3 a:hover { color: var(--on-dark-accent); }
-.home-scholarship .button.secondary { background: transparent; color: white; border-color: #a7bcb4; }
-.home-scholarship .button.secondary:hover { background: #355e5a; border-color: var(--on-dark-accent); color: var(--on-dark-accent); }
+.home-scholarship .button.secondary { background: transparent; color: white; border-color: #b3c2cc; }
+.home-scholarship .button.secondary:hover { background: #385c70; border-color: var(--on-dark-accent); color: var(--on-dark-accent); }
 .home-scholarship :focus-visible { outline-color: var(--on-dark-accent); }
 .home-scholarship + .section { padding-top: 32px; }
 .card {
@@ -313,7 +313,7 @@ p { margin: 0 0 16px; }
 .page-hero h1 { font-size: clamp(1.8rem, 3.3vw, 2.65rem); }
 .page-hero .lede { margin-bottom: 0; }
 .page-hero .eyebrow, .page-hero .lede { color: var(--on-dark-muted); }
-.page-hero .eyebrow::before { background: #d5a36d; }
+.page-hero .eyebrow::before { background: #d6a47c; }
 
 .program-label {
   color: var(--accent);
@@ -670,7 +670,7 @@ body:has(.home-scholarship) .site-footer { margin-top: 0; }
     flex-direction: column;
     align-items: stretch;
     background: var(--navy-deep);
-    border: 1px solid #988498;
+    border: 1px solid #82939f;
     box-shadow: var(--shadow);
     border-radius: 16px;
     padding: 10px;
@@ -725,12 +725,12 @@ body:has(.home-scholarship) .site-footer { margin-top: 0; }
 /* Editorial redesign preview — 2026-12-07.
    Original content, artwork, and behavior retained. */
 :root {
-  --bg:#e4d8cc; --surface:#eee3d7; --surface-soft:#d7c8bc;
-  --ink:#29262e; --muted:#524b53; --line:#c4b3a5;
-  --navy:#35283e; --navy-deep:#2b2133; --navy-2:#355e5a;
-  --accent:#824518; --accent-decor:#c08048; --accent-2:#d8aa7c;
-  --sage:#cbd7cf; --sage-surface:#dce5dc; --sage-line:#9eafa2;
-  --teal-deep:#294c49; --field-surface:#f2ebe3;
+  --bg:#f6f5f2; --surface:#ffffff; --surface-soft:#eeece8;
+  --ink:#26313a; --muted:#535e67; --line:#d3d8d9;
+  --navy:#243442; --navy-deep:#1c2833; --navy-2:#385c70;
+  --accent:#92451f; --accent-decor:#bc713e; --accent-2:#d6a47c;
+  --sage:#e5ebee; --sage-surface:#f0f3f5; --sage-line:#c6d1d8;
+  --teal-deep:#385c70; --field-surface:#ffffff;
   --radius:4px; --radius-sm:4px; --max:1220px;
   --serif:Georgia, 'Times New Roman', serif;
   --gutter:clamp(22px,4.5vw,64px);
@@ -755,13 +755,13 @@ h3 {line-height:1.35;}
 .site-nav a:hover {background:transparent;color:white;border-color:var(--accent-2);}
 .site-nav a[aria-current="page"] {color:var(--on-dark-accent);background:transparent;box-shadow:none;border-color:var(--accent-decor);}
 .site-header :focus-visible {outline-color:var(--on-dark-accent);}
-.nav-toggle {color:white;background:var(--navy);border-color:#988498;min-height:44px;}
+.nav-toggle {color:white;background:var(--navy);border-color:#82939f;min-height:44px;}
 .button {min-height:46px;padding:11px 19px;border-radius:3px;}
 .button.primary,.hero .button.primary {background:var(--navy);color:white;}
 .button.primary:hover,.hero .button.primary:hover {background:var(--navy-2);color:white;}
 .button.secondary,.hero .button.secondary {background:transparent;color:var(--navy);border-color:var(--control-line);}
 .button.secondary:hover,.hero .button.secondary:hover {background:var(--surface-soft);color:var(--navy);border-color:var(--navy);}
-.hero {background:linear-gradient(90deg, rgba(43,33,51,.88) 0%, rgba(43,33,51,.78) 54%, rgba(43,33,51,.70) 100%), url("../images/research/home-hero.png") center / cover no-repeat;border-bottom:2px solid var(--accent-decor);overflow:hidden;}
+.hero {background:linear-gradient(90deg, rgba(28,40,51,.88) 0%, rgba(28,40,51,.78) 54%, rgba(28,40,51,.70) 100%), url("../images/research/home-hero.png") center / cover no-repeat;border-bottom:2px solid var(--accent-decor);overflow:hidden;}
 .hero-inner {padding-block:clamp(42px,6vw,80px);grid-template-columns:1.12fr .88fr;column-gap:clamp(30px,5vw,70px);row-gap:28px;align-items:center;}
 .hero-copy {grid-column:1;grid-row:1;color:white;text-shadow:0 1px 4px rgba(0,0,0,.18);max-width:620px;padding-block:0;}
 .hero-copy::before {content:"MOLECULAR VIROLOGY  /  HOWARD UNIVERSITY";display:block;color:var(--on-dark-accent);font-size:.7rem;letter-spacing:.13em;font-weight:700;line-height:1.5;margin-bottom:22px;}
@@ -772,7 +772,7 @@ h3 {line-height:1.35;}
 .hero-list {display:grid;grid-template-columns:1fr;gap:0;margin:0;}
 .hero-list li {border-top:1px solid rgba(255,255,255,.24);border-left:0;padding:12px 0;align-content:start;}
 .hero-list li strong {color:white;font-size:1rem;}
-.hero-list li span {color:#f0e8ef;font-size:.88rem;line-height:1.5;}
+.hero-list li span {color:#e5edf1;font-size:.88rem;line-height:1.5;}
 .page-hero :focus-visible {outline-color:var(--navy-2);}
 .hero :focus-visible {outline-color:var(--on-dark-accent);}
 .hero .button.primary {background:var(--accent-soft);color:var(--navy);}
@@ -782,7 +782,7 @@ h3 {line-height:1.35;}
 .home-scholarship {background:var(--teal-deep);color:white;}
 .home-scholarship h2,.home-scholarship h3 {color:white;}
 .home-publications {gap:0 40px;}
-.scholarship-item {padding:20px 0 25px;border-top:1px solid #77908a;}
+.scholarship-item {padding:20px 0 25px;border-top:1px solid #c6d1d8;}
 .scholarship-item h3 {font-family:var(--serif);font-size:clamp(1.2rem,1.8vw,1.55rem);font-weight:400;line-height:1.4;margin-bottom:0;}
 .scholarship-item .program-label {color:var(--on-dark-accent);font-size:.76rem;letter-spacing:.025em;margin-bottom:10px;}
 .home-scholarship .section-link {margin-top:14px;}
@@ -840,7 +840,7 @@ h3 {line-height:1.35;}
   .header-inner {align-items:center;min-height:76px;}
   .brand strong {font-size:1.42rem;}
   .brand span {font-size:.68rem;}
-  .site-nav {top:calc(100% + 6px);background:var(--navy-deep);border-color:#988498;border-radius:3px;}
+  .site-nav {top:calc(100% + 6px);background:var(--navy-deep);border-color:#82939f;border-radius:3px;}
   .site-nav a {padding:12px 14px;border-radius:0;}
   .hero-inner {grid-template-columns:minmax(0,1fr);padding-block:36px;}
   .hero-copy {grid-column:1;grid-row:1;padding:0;}
@@ -858,3 +858,18 @@ h3 {line-height:1.35;}
   .person-card {grid-template-columns:84px minmax(0,1fr);}
   .person-body h3 {font-size:1.18rem;}
 }
+
+/* Lab identity: restrained slate and warm tiger-copper, with light reading surfaces. */
+.home-scholarship { background: var(--bg); color: var(--ink); }
+.home-scholarship h2, .home-scholarship h3 { color: var(--navy); }
+.home-scholarship .program-label { color: var(--accent); }
+.home-scholarship .scholarship-item { border-top-color: var(--line); }
+.home-scholarship .scholarship-item h3 a:hover { color: var(--accent); }
+.home-scholarship .button.secondary { color: var(--navy); background: transparent; border-color: var(--control-line); }
+.home-scholarship .button.secondary:hover { background: var(--surface-soft); color: var(--accent); border-color: var(--accent); }
+.home-scholarship :focus-visible { outline-color: var(--navy-2); }
+.hero .button.primary { background: var(--surface); color: var(--navy); }
+.hero .button.primary:hover { background: var(--accent-soft); color: var(--navy-deep); }
+.alumni-section { background: var(--sage-surface); }
+.page-hero .eyebrow { color: var(--accent); }
+.site-footer { border-top: 2px solid var(--accent-decor); }
