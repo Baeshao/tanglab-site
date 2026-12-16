@@ -2,27 +2,27 @@
    No external frameworks or remote fonts. */
 
 :root {
-  --bg: #f8f6f2;
-  --surface: #fffdfa;
-  --surface-soft: #eee7e5;
-  --ink: #302c35;
-  --muted: #5e5962;
-  --line: #d7cdca;
-  --navy: #49395b;
-  --navy-2: #426650;
-  --accent: #974b20;
-  --accent-decor: #c47b42;
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-soft: #f2f1ee;
+  --ink: #232529;
+  --muted: #52565c;
+  --line: #dadbd9;
+  --navy: #232529;
+  --navy-2: #156044;
+  --accent: #6042a0;
+  --accent-decor: #e86c25;
   --accent-2: #d6a37c;
-  --success: #426650;
-  --navy-deep: #382b49;
-  --sage: #dfe8dd;
-  --sage-surface: #e9eee6;
-  --sage-line: #b8c8b8;
-  --teal-deep: #426650;
-  --field-surface: #fffdfa;
+  --success: #156044;
+  --navy-deep: #152f27;
+  --sage: #f2f1ee;
+  --sage-surface: #f7f7f5;
+  --sage-line: #dadbd9;
+  --teal-deep: #156044;
+  --field-surface: #ffffff;
   --accent-soft: #f2dcc9;
-  --on-dark-muted: #e5dfe9;
-  --on-dark-accent: #f4c99f;
+  --on-dark-muted: #dce9e1;
+  --on-dark-accent: #ffffff;
   --control-line: #837b83;
   --shadow: 0 8px 24px rgba(56,43,73, 0.10);
   --radius: 8px;
@@ -200,7 +200,7 @@ p { margin: 0 0 16px; }
   max-width: 720px;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
 }
-.hero-copy .eyebrow { color: #f4c99f; }
+.hero-copy .eyebrow { color: #ffffff; }
 .hero-copy .eyebrow::before { background: #d6a37c; }
 .hero-copy .lede { color: rgba(255, 255, 255, 0.88); }
 
@@ -292,7 +292,7 @@ p { margin: 0 0 16px; }
 .home-scholarship .program-label { color: var(--on-dark-accent); }
 .home-scholarship .scholarship-item h3 a:hover { color: var(--on-dark-accent); }
 .home-scholarship .button.secondary { background: transparent; color: white; border-color: #b7c9b9; }
-.home-scholarship .button.secondary:hover { background: #426650; border-color: var(--on-dark-accent); color: var(--on-dark-accent); }
+.home-scholarship .button.secondary:hover { background: #156044; border-color: var(--on-dark-accent); color: var(--on-dark-accent); }
 .home-scholarship :focus-visible { outline-color: var(--on-dark-accent); }
 .home-scholarship + .section { padding-top: 32px; }
 .card {
@@ -725,12 +725,12 @@ body:has(.home-scholarship) .site-footer { margin-top: 0; }
 /* Editorial redesign preview — 2026-12-07.
    Original content, artwork, and behavior retained. */
 :root {
-  --bg:#f8f6f2; --surface:#fffdfa; --surface-soft:#eee7e5;
-  --ink:#302c35; --muted:#5e5962; --line:#d7cdca;
-  --navy:#49395b; --navy-deep:#382b49; --navy-2:#426650;
-  --accent:#974b20; --accent-decor:#c47b42; --accent-2:#d6a37c;
-  --sage:#dfe8dd; --sage-surface:#e9eee6; --sage-line:#b8c8b8;
-  --teal-deep:#426650; --field-surface:#fffdfa;
+  --bg:#ffffff; --surface:#ffffff; --surface-soft:#f2f1ee;
+  --ink:#232529; --muted:#52565c; --line:#dadbd9;
+  --navy:#232529; --navy-deep:#152f27; --navy-2:#156044;
+  --accent:#6042a0; --accent-decor:#e86c25; --accent-2:#d6a37c;
+  --sage:#f2f1ee; --sage-surface:#f7f7f5; --sage-line:#dadbd9;
+  --teal-deep:#156044; --field-surface:#ffffff;
   --radius:4px; --radius-sm:4px; --max:1220px;
   --serif:Georgia, 'Times New Roman', serif;
   --gutter:clamp(22px,4.5vw,64px);
@@ -782,7 +782,7 @@ h3 {line-height:1.35;}
 .home-scholarship {background:var(--teal-deep);color:white;}
 .home-scholarship h2,.home-scholarship h3 {color:white;}
 .home-publications {gap:0 40px;}
-.scholarship-item {padding:20px 0 25px;border-top:1px solid #b8c8b8;}
+.scholarship-item {padding:20px 0 25px;border-top:1px solid #dadbd9;}
 .scholarship-item h3 {font-family:var(--serif);font-size:clamp(1.2rem,1.8vw,1.55rem);font-weight:400;line-height:1.4;margin-bottom:0;}
 .scholarship-item .program-label {color:var(--on-dark-accent);font-size:.76rem;letter-spacing:.025em;margin-bottom:10px;}
 .home-scholarship .section-link {margin-top:14px;}
@@ -859,8 +859,8 @@ h3 {line-height:1.35;}
   .person-body h3 {font-size:1.18rem;}
 }
 
-/* Tang Lab identity: muted purple, botanical green, burnt orange and soft stone. */
-.home-scholarship { background: var(--surface-soft); color: var(--ink); }
+/* Tang Lab identity: white and stone with forest green and violet. */
+.home-scholarship { background: var(--bg); color: var(--ink); }
 .home-scholarship h2, .home-scholarship h3 { color: var(--navy); }
 .home-scholarship .program-label { color: var(--navy-2); }
 .home-scholarship .scholarship-item { border-top-color: var(--line); }
@@ -872,4 +872,20 @@ h3 {line-height:1.35;}
 .hero .button.primary:hover { background: var(--accent-soft); color: var(--navy-deep); }
 .alumni-section { background: var(--sage-surface); }
 .page-hero .eyebrow { color: var(--accent); }
-.site-footer { border-top: 2px solid var(--accent-decor); }
+.site-footer { border-top-color: var(--navy-deep); }
+.site-footer a:hover { color: #ffb779; }
+.site-header, .site-nav { background: var(--surface); border-color: var(--line); }
+.brand, .site-nav a[aria-current="page"] { color: var(--accent); }
+.brand span { color: var(--muted); }
+.site-nav a { color: var(--ink); }
+.brand:hover, .site-nav a:hover { color: var(--navy-2); }
+.site-nav a:hover { border-color: var(--navy-2); }
+.site-header :focus-visible { outline-color: var(--accent); }
+.nav-toggle, .button.primary { background: var(--navy-2); border-color: var(--navy-2); }
+.button.primary:hover { background: var(--navy-deep); }
+.page-hero h1, .section h2 { color: var(--navy-deep); }
+.hero { border-bottom-color: transparent; }
+.hero .button.primary { background: #ffac65; color: #241b16; border-color: transparent; }
+.hero .button.primary:hover { background: white; color: var(--ink); }
+.hero .button.secondary { background: rgba(0,0,0,.38); }
+.home-scholarship .program-label { color: var(--accent); }
