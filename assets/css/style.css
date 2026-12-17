@@ -4,24 +4,24 @@
 :root {
   --bg: #ffffff;
   --surface: #ffffff;
-  --surface-soft: #f2f1ee;
-  --ink: #232529;
-  --muted: #52565c;
-  --line: #dadbd9;
-  --navy: #232529;
-  --navy-2: #156044;
-  --accent: #6042a0;
-  --accent-decor: #e86c25;
+  --surface-soft: #f1efeb;
+  --ink: #292832;
+  --muted: #595762;
+  --line: #dad7d3;
+  --navy: #292832;
+  --navy-2: #396453;
+  --accent: #54466c;
+  --accent-decor: #cc7945;
   --accent-2: #d6a37c;
-  --success: #156044;
-  --navy-deep: #152f27;
-  --sage: #f2f1ee;
-  --sage-surface: #f7f7f5;
-  --sage-line: #dadbd9;
-  --teal-deep: #156044;
+  --success: #396453;
+  --navy-deep: #22232f;
+  --sage: #f1efeb;
+  --sage-surface: #f6f5f2;
+  --sage-line: #dad7d3;
+  --teal-deep: #396453;
   --field-surface: #ffffff;
   --accent-soft: #f2dcc9;
-  --on-dark-muted: #dce9e1;
+  --on-dark-muted: #e3dfe9;
   --on-dark-accent: #ffffff;
   --control-line: #837b83;
   --shadow: 0 8px 24px rgba(56,43,73, 0.10);
@@ -292,7 +292,7 @@ p { margin: 0 0 16px; }
 .home-scholarship .program-label { color: var(--on-dark-accent); }
 .home-scholarship .scholarship-item h3 a:hover { color: var(--on-dark-accent); }
 .home-scholarship .button.secondary { background: transparent; color: white; border-color: #b7c9b9; }
-.home-scholarship .button.secondary:hover { background: #156044; border-color: var(--on-dark-accent); color: var(--on-dark-accent); }
+.home-scholarship .button.secondary:hover { background: #396453; border-color: var(--on-dark-accent); color: var(--on-dark-accent); }
 .home-scholarship :focus-visible { outline-color: var(--on-dark-accent); }
 .home-scholarship + .section { padding-top: 32px; }
 .card {
@@ -725,12 +725,12 @@ body:has(.home-scholarship) .site-footer { margin-top: 0; }
 /* Editorial redesign preview — 2026-12-07.
    Original content, artwork, and behavior retained. */
 :root {
-  --bg:#ffffff; --surface:#ffffff; --surface-soft:#f2f1ee;
-  --ink:#232529; --muted:#52565c; --line:#dadbd9;
-  --navy:#232529; --navy-deep:#152f27; --navy-2:#156044;
-  --accent:#6042a0; --accent-decor:#e86c25; --accent-2:#d6a37c;
-  --sage:#f2f1ee; --sage-surface:#f7f7f5; --sage-line:#dadbd9;
-  --teal-deep:#156044; --field-surface:#ffffff;
+  --bg:#ffffff; --surface:#ffffff; --surface-soft:#f1efeb;
+  --ink:#292832; --muted:#595762; --line:#dad7d3;
+  --navy:#292832; --navy-deep:#22232f; --navy-2:#396453;
+  --accent:#54466c; --accent-decor:#cc7945; --accent-2:#d6a37c;
+  --sage:#f1efeb; --sage-surface:#f6f5f2; --sage-line:#dad7d3;
+  --teal-deep:#396453; --field-surface:#ffffff;
   --radius:4px; --radius-sm:4px; --max:1220px;
   --serif:Georgia, 'Times New Roman', serif;
   --gutter:clamp(22px,4.5vw,64px);
@@ -782,7 +782,7 @@ h3 {line-height:1.35;}
 .home-scholarship {background:var(--teal-deep);color:white;}
 .home-scholarship h2,.home-scholarship h3 {color:white;}
 .home-publications {gap:0 40px;}
-.scholarship-item {padding:20px 0 25px;border-top:1px solid #dadbd9;}
+.scholarship-item {padding:20px 0 25px;border-top:1px solid #dad7d3;}
 .scholarship-item h3 {font-family:var(--serif);font-size:clamp(1.2rem,1.8vw,1.55rem);font-weight:400;line-height:1.4;margin-bottom:0;}
 .scholarship-item .program-label {color:var(--on-dark-accent);font-size:.76rem;letter-spacing:.025em;margin-bottom:10px;}
 .home-scholarship .section-link {margin-top:14px;}
@@ -859,8 +859,8 @@ h3 {line-height:1.35;}
   .person-body h3 {font-size:1.18rem;}
 }
 
-/* Tang Lab identity: white and stone with forest green and violet. */
-.home-scholarship { background: var(--bg); color: var(--ink); }
+/* Tang Lab identity: stone, ink violet, mineral green and apricot. */
+.home-scholarship { background: var(--surface-soft); color: var(--ink); }
 .home-scholarship h2, .home-scholarship h3 { color: var(--navy); }
 .home-scholarship .program-label { color: var(--navy-2); }
 .home-scholarship .scholarship-item { border-top-color: var(--line); }
@@ -873,7 +873,7 @@ h3 {line-height:1.35;}
 .alumni-section { background: var(--sage-surface); }
 .page-hero .eyebrow { color: var(--accent); }
 .site-footer { border-top-color: var(--navy-deep); }
-.site-footer a:hover { color: #ffb779; }
+.site-footer a:hover { color: #f2bd91; }
 .site-header, .site-nav { background: var(--surface); border-color: var(--line); }
 .brand, .site-nav a[aria-current="page"] { color: var(--accent); }
 .brand span { color: var(--muted); }
@@ -885,7 +885,11 @@ h3 {line-height:1.35;}
 .button.primary:hover { background: var(--navy-deep); }
 .page-hero h1, .section h2 { color: var(--navy-deep); }
 .hero { border-bottom-color: transparent; }
-.hero .button.primary { background: #ffac65; color: #241b16; border-color: transparent; }
+.hero .button.primary { background: #f2bd91; color: #241b16; border-color: transparent; }
 .hero .button.primary:hover { background: white; color: var(--ink); }
 .hero .button.secondary { background: rgba(0,0,0,.38); }
-.home-scholarship .program-label { color: var(--accent); }
+.home-scholarship .program-label, .role { color: var(--navy-2); }
+.home-scholarship h2, .page-hero h1, .section h2 { color: var(--accent); }
+body .hero { border-bottom-color: var(--surface-soft); }
+.site-nav a[aria-current="page"] { border-color: var(--accent-decor); }
+.site-footer a { color: var(--on-dark-muted); }
