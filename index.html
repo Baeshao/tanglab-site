@@ -9,6 +9,50 @@
   <link rel="stylesheet" href="assets/css/style.css?v=tang-purple-green-orange-20261208">
   <link rel="stylesheet" href="assets/css/home.css?v=palette-20261207">
   <script defer src="assets/js/script.js?v=20261207e"></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://baeshao.github.io/tanglab-site/#organization",
+          "name": "Tang Lab",
+          "alternateName": "Tang Laboratory",
+          "url": "https://baeshao.github.io/tanglab-site/",
+          "logo": "https://baeshao.github.io/tanglab-site/assets/branding/tang-lab-logo.png",
+          "description": "Academic research laboratory at Howard University College of Medicine.",
+          "parentOrganization": {
+            "@type": "CollegeOrUniversity",
+            "name": "Howard University"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://baeshao.github.io/tanglab-site/#website",
+          "name": "Tang Lab",
+          "url": "https://baeshao.github.io/tanglab-site/",
+          "publisher": {
+            "@id": "https://baeshao.github.io/tanglab-site/#organization"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://baeshao.github.io/tanglab-site/#webpage",
+          "url": "https://baeshao.github.io/tanglab-site/",
+          "name": "Tang Lab | Howard University College of Medicine",
+          "isPartOf": {
+            "@id": "https://baeshao.github.io/tanglab-site/#website"
+          },
+          "about": {
+            "@id": "https://baeshao.github.io/tanglab-site/#organization"
+          },
+          "mainEntity": {
+            "@id": "https://baeshao.github.io/tanglab-site/#organization"
+          }
+        }
+      ]
+    }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
