@@ -1,0 +1,10 @@
+# Local editor and operating system files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]

@@ -1,23 +1,58 @@
-/* Home only: preserve clearer microscopy image without overriding the shared palette. */
+/* Homepage */
 .hero {
   background:
-    linear-gradient(90deg, rgba(24,25,29,.54) 0%, rgba(24,25,29,.45) 29%, rgba(24,25,29,.24) 52%, rgba(24,25,29,.43) 76%, rgba(24,25,29,.51) 100%),
-    url("../images/research/home-hero.png") center / cover no-repeat;
-  background-color: #18191d;
-  border-bottom: 2px solid var(--accent-decor);
+    linear-gradient(90deg, rgba(15,16,22,.62), rgba(15,16,22,.28) 53%, rgba(15,16,22,.58)),
+    #18191d url("../images/research/home-hero.webp") center / cover no-repeat;
+  color: white;
+  text-shadow: 0 1px 3px #000, 0 2px 12px rgba(0,0,0,.65);
 }
-.hero-copy, .hero-focus {
-  text-shadow: 0 1px 3px rgba(0,0,0,.95), 0 2px 12px rgba(0,0,0,.65);
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.12fr .88fr;
+  align-items: center;
+  gap: 28px clamp(30px, 5vw, 70px);
+  padding-block: clamp(42px, 6vw, 80px);
 }
-.hero-copy .lede, .hero-list li span { color: #fff; }
+.hero h1 { font-size: clamp(2.35rem, 6vw, 5rem); line-height: 1.05; }
+.hero-copy .lede { font-size: clamp(1.06rem, 1.65vw, 1.24rem); max-width: 48ch; }
+.hero-focus { padding-left: 24px; border-left: 1px solid rgba(255,255,255,.5); }
+.hero-focus h2, .hero .eyebrow {
+  font: 700 .75rem/1.5 Arial, Helvetica, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: white;
+}
+.hero .eyebrow { margin-bottom: 20px; }
+.hero-list { padding: 0; margin: 0; list-style: none; }
+.hero-list li { display: grid; gap: 2px; padding: 12px 0; border-top: 1px solid rgba(255,255,255,.34); }
+.hero-list li span { font-size: .92rem; line-height: 1.5; }
+.hero :focus-visible { outline-color: white; }
 .hero .button { text-shadow: none; }
-.hero-focus { border-color: rgba(255,255,255,.5); }
-.hero-list li { border-color: rgba(255,255,255,.34); }
+.hero .button.primary { background: #f2bd91; color: #241b16; }
+.hero .button.secondary { background: rgba(0,0,0,.38); color: white; border-color: rgba(255,255,255,.68); }
+.hero .button:hover { background: white; color: var(--ink); }
+.home-scholarship { background: var(--stone); }
+.home-publications { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
+.scholarship-item { padding: 20px 0 25px; border-top: 1px solid var(--line); }
+.scholarship-item h3 { font: 400 clamp(1.2rem, 1.8vw, 1.55rem)/1.4 var(--serif); margin: 0; }
+.scholarship-item h3 a { color: inherit; text-decoration: none; }
+.scholarship-item h3 a:hover { color: var(--violet); text-decoration: underline; }
+.program-label { color: var(--green); font-weight: 700; font-size: .81rem; letter-spacing: .025em; margin-bottom: 10px; }
+.home-scholarship .section-link { margin-top: 14px; }
+.footer-logo-frame {
+  width: 72px;
+  height: 72px;
+  flex: 0 0 72px;
+  background: white url("../branding/tang-lab-footer.webp") center / 155% no-repeat;
+  border-radius: 3px;
+}
 @media (max-width: 760px) {
-  .hero {
-    background:
-      linear-gradient(180deg, rgba(24,25,29,.54) 0%, rgba(24,25,29,.43) 45%, rgba(24,25,29,.54) 100%),
-      url("../images/research/home-hero.png") center / cover no-repeat;
-    background-color: #18191d;
-  }
+  .hero-inner, .home-publications { grid-template-columns: minmax(0, 1fr); }
+  .hero-inner { padding-block: 36px; }
+  .hero-focus { border: 0; padding: 0; }
+  .hero { background-image: linear-gradient(rgba(15,16,22,.55), rgba(15,16,22,.5)), url("../images/research/home-hero.webp"); }
+  .footer-logo-frame { width: 64px; height: 64px; flex-basis: 64px; }
+}
+@media (max-width: 420px) {
+  .hero .button { padding-inline: 12px; }
 }

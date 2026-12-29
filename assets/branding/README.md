@@ -1,7 +1,11 @@
-# Branding
+# Tang Lab artwork
 
-- `tang-lab-logo.png` — original tiger artwork, used in the homepage footer.
-- `favicon.svg` — isolated T-shaped browser-tab mark.
-- `tiger-mark.svg` and `source/` — retained source and auxiliary branding assets; not used by the current pages.
+| File | Use |
+| --- | --- |
+| `favicon.svg` | T-shaped mark for browser tabs |
+| `tang-lab-footer.webp` | Small web copy for the homepage footer |
+| `tang-lab-logo.png` | Original tiger artwork and organization logo in structured data |
+| `tiger-mark.svg` | Alternate SVG wrapper referencing the adjacent PNG |
+| `source/` | Earlier PNG favicon artwork kept for reference |
 
-Preserve the original logo proportions and colors.
+Preserve the logo’s proportions and colors. If the original artwork changes, refresh the footer copy and verify the crop at both desktop and mobile sizes.
